@@ -36,8 +36,9 @@ font = "files/akashi.ttf"
 radius = 0.0
 row = "$list_row"
 scroll = "center"
-selected = { color = "$gridimageselectedcolor", fill = "#00000000" }
+selected = { color = "$gridimageselectedcolor", fill = "$controllercolor" }
 size = "$list_size"
+whole_rows = true
 z = 200
 
 [[view.list-gamelist.systems.el]]
@@ -142,8 +143,9 @@ font = "files/akashi.ttf"
 radius = 0.0
 row = "$list_row"
 scroll = "center"
-selected = { color = "$gridimageselectedcolor", fill = "#00000000" }
+selected = { color = "$gridimageselectedcolor", fill = "$controllercolor" }
 size = "$list_size"
+whole_rows = true
 z = 200
 
 [[view.list-gamelist.games.el]]
@@ -273,7 +275,7 @@ upper_labels = true
 z = 900
 font = "files/akashi.ttf"
 color = "#F3EFE0FF"
-label_color = "#00000000"
+label_color = "#F3EFE0FF"
 
 [[view.list-gamelist.details.el]]
 id = "botoes"

@@ -67,7 +67,7 @@ columns = 5
 rows = 4
 rect = { h = 0.69, w = 0.83, x = 0.465, y = 0.4975 }
 anchor = "center"
-item = { image = ["system.logo", "files/logos/emulators.svg"], text = "${item.name}" }
+item = { image = ["system.logo", "system.image"], text = "${item.name}" }
 loop = false
 selected = { frame = { color = "$controllercolor", radius = 0.012, width = 0.006 }, opacity = 1.0, scale = 1.0, tint = "$gridimageselectedcolor" }
 spacing = 0.03

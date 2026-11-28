@@ -4,7 +4,7 @@ name = "Adroit"
 default_view = "grid-gamelist"
 description = { en = "Adroit by RickAndTired, from ES-DE: a clean grid of system logos and covers over an animated neon background.", pt_BR = "Adroit de RickAndTired, vindo do ES-DE: grade limpa de logos e capas sobre um fundo neon animado." }
 author = "RickAndTired (original); Arch R (conversion)"
-version = "1.0.0"
+version = "1.0.1"
 min_launcher = "0.6.1"
 license = "CC BY-NC-SA 4.0"
 background = "#000000"
