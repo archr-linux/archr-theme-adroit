@@ -1,0 +1,69 @@
+# Variáveis: o que muda com o formato da tela e com as opções.
+[vars]
+backgroundimage_opacity = 1.0
+sysclock_rect_h = 0.0325
+sysclock_rect_x = 0.782
+sysclock_rect_y = 0.035
+prompt_rect_y = 0.0125
+controllercolor = "#F3EFE0FF"
+gridimageselectedcolor = "#222222FF"
+background_opacity = 0.0
+background_src = "files/background-dark.svg"
+sysclock_rect_x_2 = 0.785
+help_rect_h = 0.05
+gamelist-grid_columns = 8
+gamelist-grid_rect_h = 0.685
+gamelist-grid_rect_w = 0.835
+gamelist-grid_rect_x = 0.4825
+gamelist-grid_rect_y = 0.47982
+gamelist-grid_rows = 3
+gamelist-grid_spacing = 0.005
+gamename_rect_x = 0.58
+playersmetadata_rect_x = 0.747
+players_rect_x = 0.68
+list_rect_w = 0.56
+list_rect_x = 0.025
+list_row = 0.06563
+list_size = 0.025
+controller_rect_w = 0.3125
+controller_rect_x = 0.7725
+controller_src = "files/system-controllers/${system}.svg"
+help_rect_h_2 = 0.05
+help_rect_y = 0.95
+prompt_rect_h = 0.075
+prompt_rect_w = 0.704
+prompt_rect_x = 0.07
+prompt_size = 0.05
+rating-outline_rect_h = 0.04875
+rating-outline_rect_w = 0.037
+rating-outline_rect_x = 0.983
+players_rect_x_2 = 0.975
+
+[aspect.square.vars]
+sysclock_rect_h = 0.03575
+sysclock_rect_x = -0.1
+sysclock_rect_y = 0.004
+sysclock_rect_x_2 = -0.1
+help_rect_h = 0.045
+gamename_rect_x = 0.675
+playersmetadata_rect_x = 0.9
+players_rect_x = 0.805
+prompt_rect_w = 0.749
+prompt_rect_x = 0.025
+rating-outline_rect_w = 0.05
+rating-outline_rect_x = 0.99
+
+[aspect.wide.vars]
+prompt_rect_y = 0.015
+sysclock_rect_x_2 = 0.782
+gamename_rect_x = 0.65
+playersmetadata_rect_x = 0.78
+players_rect_x = 0.725
+list_rect_w = 0.6
+list_rect_x = 0.07
+controller_rect_w = 0.23438
+controller_rect_x = 0.8125
+rating-outline_rect_h = 0.05
+rating-outline_rect_w = 0.0275
+rating-outline_rect_x = 0.9785
+players_rect_x_2 = 0.979

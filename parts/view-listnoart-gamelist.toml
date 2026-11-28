@@ -1,0 +1,281 @@
+[view.listnoart-gamelist]
+name = { en = "List No Art" }
+
+[[view.listnoart-gamelist.systems.el]]
+id = "backgroundimage"
+kind = "image"
+src = "files/background.jpg"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$backgroundimage_opacity"
+z = 8
+
+[[view.listnoart-gamelist.systems.el]]
+id = "backgroundvideo"
+kind = "video"
+src = "files/background.mp4"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+delay = 0.0
+fit = "stretch"
+opacity = "$backgroundimage_opacity"
+z = 16
+
+[[view.listnoart-gamelist.systems.el]]
+id = "sysclock"
+kind = "status"
+rect = { h = 0.039, w = 0.2, x = 0.782, y = 0.02 }
+color = "#F3EFE0FF"
+z = 996
+
+[[view.listnoart-gamelist.systems.el]]
+id = "list"
+kind = "list"
+rect = { h = 0.75, w = "$list_rect_w", x = "$list_rect_x", y = 0.15 }
+color = "$controllercolor"
+font = "files/akashi.ttf"
+radius = 0.0
+row = "$list_row"
+scroll = "center"
+selected = { color = "$gridimageselectedcolor", fill = "#00000000" }
+size = "$list_size"
+z = 200
+
+[[view.listnoart-gamelist.systems.el]]
+id = "controller"
+kind = "image"
+src = "$controller_src"
+rect = { h = 0.4, w = "$controller_rect_w", x = "$controller_rect_x", y = 0.75 }
+anchor = "bottom"
+tint = "$controllercolor"
+z = 120
+
+[[view.listnoart-gamelist.systems.el]]
+id = "syslogo"
+kind = "image"
+src = "files/logos/${system}.svg"
+rect = { h = 0.13, w = 0.25, x = "$controller_rect_x", y = 0.91 }
+anchor = "bottom"
+tint = "$controllercolor"
+z = 120
+
+[[view.listnoart-gamelist.systems.el]]
+id = "help"
+kind = "hints"
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y" }
+align = "center"
+badge = "#F3EFE0FF"
+color = "#F3EFE0FF"
+when = { aspect = ["classic"] }
+z = 995
+
+[[view.listnoart-gamelist.systems.el]]
+id = "help-square"
+kind = "hints"
+rect = { h = 0.07, w = 1.0, x = 0.0, y = 0.93 }
+align = "center"
+badge = "#F3EFE0FF"
+color = "#F3EFE0FF"
+when = { aspect = ["square"] }
+z = 995
+
+[[view.listnoart-gamelist.systems.el]]
+id = "help-wide"
+kind = "hints"
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y" }
+align = "center"
+badge = "#F3EFE0FF"
+color = "#F3EFE0FF"
+when = { aspect = ["wide"] }
+z = 995
+
+[[view.listnoart-gamelist.systems.el]]
+id = "prompt"
+kind = "text"
+text = "Systems"
+rect = { h = "$prompt_rect_h", w = "$prompt_rect_w", x = "$prompt_rect_x", y = "$prompt_rect_y" }
+color = "#F3EFE0FF"
+fit_text = "shrink"
+font = "files/akashi.ttf"
+size = "$prompt_size"
+z = 160
+
+[[view.listnoart-gamelist.systems.el]]
+id = "background"
+kind = "image"
+src = "$background_src"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$background_opacity"
+z = 4
+
+[[view.listnoart-gamelist.games.el]]
+id = "backgroundimage"
+kind = "image"
+src = "files/background.jpg"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$backgroundimage_opacity"
+z = 8
+
+[[view.listnoart-gamelist.games.el]]
+id = "backgroundvideo"
+kind = "video"
+src = "files/background.mp4"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+delay = 0.0
+fit = "stretch"
+opacity = "$backgroundimage_opacity"
+z = 16
+
+[[view.listnoart-gamelist.games.el]]
+id = "sysclock"
+kind = "status"
+rect = { h = 0.039, w = 0.2, x = 0.782, y = 0.02 }
+color = "#F3EFE0FF"
+z = 996
+
+[[view.listnoart-gamelist.games.el]]
+id = "list"
+kind = "list"
+rect = { h = 0.75, w = "$list_rect_w", x = "$list_rect_x", y = 0.15 }
+color = "$controllercolor"
+font = "files/akashi.ttf"
+radius = 0.0
+row = "$list_row"
+scroll = "center"
+selected = { color = "$gridimageselectedcolor", fill = "#00000000" }
+size = "$list_size"
+z = 200
+
+[[view.listnoart-gamelist.games.el]]
+id = "controller"
+kind = "image"
+src = "$controller_src"
+rect = { h = 0.4, w = "$controller_rect_w", x = "$controller_rect_x", y = 0.75 }
+anchor = "bottom"
+tint = "$controllercolor"
+z = 120
+
+[[view.listnoart-gamelist.games.el]]
+id = "syslogo"
+kind = "image"
+src = "files/logos/${system}.svg"
+rect = { h = 0.13, w = 0.25, x = "$controller_rect_x", y = 0.91 }
+anchor = "bottom"
+tint = "$controllercolor"
+z = 120
+
+[[view.listnoart-gamelist.games.el]]
+id = "help"
+kind = "hints"
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y" }
+align = "center"
+badge = "#F3EFE0FF"
+color = "#F3EFE0FF"
+when = { aspect = ["classic"] }
+z = 995
+
+[[view.listnoart-gamelist.games.el]]
+id = "help-square"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "#F3EFE0FF"
+color = "#F3EFE0FF"
+when = { aspect = ["square"] }
+z = 995
+
+[[view.listnoart-gamelist.games.el]]
+id = "help-wide"
+kind = "hints"
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y" }
+align = "center"
+badge = "#F3EFE0FF"
+color = "#F3EFE0FF"
+when = { aspect = ["wide"] }
+z = 995
+
+[[view.listnoart-gamelist.games.el]]
+id = "rating-outline"
+kind = "image"
+src = "files/images/rating.svg"
+rect = { h = "$rating-outline_rect_h", w = "$rating-outline_rect_w", x = "$rating-outline_rect_x", y = 0.725 }
+anchor = "right"
+fit = "stretch"
+tint = "$controllercolor"
+z = 120
+
+[[view.listnoart-gamelist.games.el]]
+id = "players-outline"
+kind = "image"
+src = "files/images/players.svg"
+rect = { h = "$rating-outline_rect_h", w = "$rating-outline_rect_w", x = "$rating-outline_rect_x", y = 0.669 }
+anchor = "right"
+fit = "stretch"
+tint = "$controllercolor"
+z = 120
+
+[[view.listnoart-gamelist.games.el]]
+id = "players"
+kind = "text"
+text = "${game.players.count}"
+rect = { h = 0.05, w = 0.05, x = "$players_rect_x_2", y = 0.66375 }
+anchor = "center"
+color = "$controllercolor"
+font = "files/akashi.ttf"
+size = 0.02
+wrap = true
+z = 160
+
+[[view.listnoart-gamelist.games.el]]
+id = "background"
+kind = "image"
+src = "$background_src"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$background_opacity"
+z = 4
+
+# Detalhes: a tela de jogos com a capa, a ficha e os botões no lugar da lista.
+[view.listnoart-gamelist.details]
+base = "games"
+remove = ["list"]
+
+[[view.listnoart-gamelist.details.el]]
+id = "fundo-ficha"
+kind = "rect"
+rect = { h = 0.78, w = 0.53, x = 0.04, y = 0.135 }
+fill = "#00000099"
+radius = 0.012
+z = 899
+
+[[view.listnoart-gamelist.details.el]]
+id = "capa"
+kind = "image"
+src = ["game.cover", "game.screenshot"]
+rect = { h = 0.375, w = 0.5, x = 0.055, y = 0.15 }
+radius = 0.01
+z = 900
+
+[[view.listnoart-gamelist.details.el]]
+id = "ficha"
+kind = "fields"
+rows = [
+  { label = "@genre", value = "${game.genre}" },
+  { label = "@players", value = "${game.players}" },
+  { label = "@developer", value = "${game.developer}" },
+  { label = "@last_played", value = "${game.last_played}" },
+]
+rect = { h = 0.24, w = 0.5, x = 0.055, y = 0.5475 }
+size = 0.02125
+upper_labels = true
+z = 900
+font = "files/akashi.ttf"
+color = "#F3EFE0FF"
+label_color = "#00000000"
+
+[[view.listnoart-gamelist.details.el]]
+id = "botoes"
+kind = "actions"
+rect = { h = 0.075, w = 0.5, x = 0.055, y = 0.81 }
+z = 900

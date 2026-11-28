@@ -1,0 +1,223 @@
+[view.gridphysical-gamelist]
+name = { en = "Grid Physical Media" }
+
+[[view.gridphysical-gamelist.systems.el]]
+id = "backgroundimage"
+kind = "image"
+src = "files/background.jpg"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$backgroundimage_opacity"
+z = 8
+
+[[view.gridphysical-gamelist.systems.el]]
+id = "backgroundvideo"
+kind = "video"
+src = "files/background.mp4"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+delay = 0.0
+fit = "stretch"
+opacity = "$backgroundimage_opacity"
+z = 16
+
+[[view.gridphysical-gamelist.systems.el]]
+id = "sysclock"
+kind = "status"
+rect = { h = "$sysclock_rect_h", w = 0.2, x = "$sysclock_rect_x", y = "$sysclock_rect_y" }
+color = "#F3EFE0FF"
+z = 996
+
+[[view.gridphysical-gamelist.systems.el]]
+id = "help"
+kind = "hints"
+rect = { h = 0.05, w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "#F3EFE0FF"
+color = "#F3EFE0FF"
+z = 995
+
+[[view.gridphysical-gamelist.systems.el]]
+id = "prompt"
+kind = "text"
+text = "Systems"
+rect = { h = 0.075, w = 0.704, x = 0.07, y = "$prompt_rect_y" }
+color = "#F3EFE0FF"
+fit_text = "shrink"
+font = "files/akashi.ttf"
+size = 0.05
+when = { aspect = ["classic", "wide"] }
+z = 160
+
+[[view.gridphysical-gamelist.systems.el]]
+id = "prompt-square"
+kind = "text"
+text = "Systems"
+rect = { h = 0.075, w = 0.965, x = 0.035, y = 0.025 }
+color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+size = 0.05
+when = { aspect = ["square"] }
+z = 160
+
+[[view.gridphysical-gamelist.systems.el]]
+id = "system-grid"
+kind = "grid"
+of = "systems"
+columns = 5
+rows = 4
+rect = { h = 0.69, w = 0.83, x = 0.465, y = 0.4975 }
+anchor = "center"
+item = { image = ["system.logo", "files/logos/emulators.svg"], text = "${item.name}" }
+loop = false
+selected = { frame = { color = "$controllercolor", radius = 0.012, width = 0.006 }, opacity = 1.0, scale = 1.0, tint = "$gridimageselectedcolor" }
+spacing = 0.03
+z = 200
+
+[[view.gridphysical-gamelist.systems.el]]
+id = "background"
+kind = "image"
+src = "$background_src"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$background_opacity"
+z = 4
+
+[[view.gridphysical-gamelist.games.el]]
+id = "backgroundimage"
+kind = "image"
+src = "files/background.jpg"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "cover"
+opacity = "$backgroundimage_opacity"
+z = 8
+
+[[view.gridphysical-gamelist.games.el]]
+id = "backgroundvideo"
+kind = "video"
+src = "files/background.mp4"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+delay = 0.0
+fit = "stretch"
+opacity = "$backgroundimage_opacity"
+z = 16
+
+[[view.gridphysical-gamelist.games.el]]
+id = "sysclock"
+kind = "status"
+rect = { h = "$sysclock_rect_h", w = 0.2, x = "$sysclock_rect_x_2", y = "$sysclock_rect_y" }
+color = "#F3EFE0FF"
+z = 996
+
+[[view.gridphysical-gamelist.games.el]]
+id = "help"
+kind = "hints"
+rect = { h = "$help_rect_h", w = 1.0, x = 0.0, y = 0.95 }
+align = "center"
+badge = "#F3EFE0FF"
+color = "#F3EFE0FF"
+z = 995
+
+[[view.gridphysical-gamelist.games.el]]
+id = "gamelist-grid"
+kind = "grid"
+of = "games"
+columns = "$gamelist-grid_columns"
+rows = "$gamelist-grid_rows"
+rect = { h = "$gamelist-grid_rect_h", w = "$gamelist-grid_rect_w", x = "$gamelist-grid_rect_x", y = "$gamelist-grid_rect_y" }
+anchor = [0.5, 0.515]
+item = { color = "$controllercolor", font = "files/akashi.ttf", image = ["game.cover", "game.logo", "game.screenshot"], text = "${item.name}" }
+loop = false
+selected = { opacity = 1.0, scale = 1.325 }
+spacing = "$gamelist-grid_spacing"
+z = 200
+
+[[view.gridphysical-gamelist.games.el]]
+id = "gamename"
+kind = "text"
+text = "${game.name}"
+rect = { h = 0.024, w = 0.3, x = "$gamename_rect_x", y = 0.0075 }
+color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+size = 0.025
+valign = "top"
+z = 160
+
+[[view.gridphysical-gamelist.games.el]]
+id = "rating"
+kind = "rating"
+rect = { h = 0.024, w = 0.3, x = "$gamename_rect_x", y = 0.075 }
+size = 0.024
+spacing = 0.0
+z = 160
+
+[[view.gridphysical-gamelist.games.el]]
+id = "playersmetadata"
+kind = "text"
+text = "${game.players.count}"
+rect = { h = 0.024, w = 0.3, x = "$playersmetadata_rect_x", y = 0.075 }
+color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+size = 0.02
+z = 160
+
+[[view.gridphysical-gamelist.games.el]]
+id = "players"
+kind = "text"
+text = "Players:"
+rect = { h = 0.024, w = 0.3, x = "$players_rect_x", y = 0.075 }
+color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+size = 0.02
+z = 160
+
+[[view.gridphysical-gamelist.games.el]]
+id = "background"
+kind = "image"
+src = "$background_src"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.0 }
+fit = "stretch"
+opacity = "$background_opacity"
+z = 4
+
+# Detalhes: a tela de jogos com a capa, a ficha e os botões no lugar da lista.
+[view.gridphysical-gamelist.details]
+base = "games"
+remove = ["gamelist-grid"]
+
+[[view.gridphysical-gamelist.details.el]]
+id = "fundo-ficha"
+kind = "rect"
+rect = { h = 0.715, w = 0.805, x = 0.08, y = 0.11205 }
+fill = "#00000099"
+radius = 0.012
+z = 899
+
+[[view.gridphysical-gamelist.details.el]]
+id = "capa"
+kind = "image"
+src = ["game.cover", "game.screenshot"]
+rect = { h = 0.3425, w = 0.775, x = 0.095, y = 0.12705 }
+radius = 0.01
+z = 900
+
+[[view.gridphysical-gamelist.details.el]]
+id = "ficha"
+kind = "fields"
+rows = [
+  { label = "@genre", value = "${game.genre}" },
+  { label = "@players", value = "${game.players}" },
+  { label = "@developer", value = "${game.developer}" },
+  { label = "@last_played", value = "${game.last_played}" },
+]
+rect = { h = 0.2192, w = 0.775, x = 0.095, y = 0.4901 }
+size = 0.02975
+upper_labels = true
+z = 900
+font = "files/akashi.ttf"
+color = "#F3EFE0FF"
+
+[[view.gridphysical-gamelist.details.el]]
+id = "botoes"
+kind = "actions"
+rect = { h = 0.0685, w = 0.775, x = 0.095, y = 0.72985 }
+z = 900
