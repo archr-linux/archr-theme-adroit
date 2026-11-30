@@ -2,21 +2,23 @@
 # o subset "colorScheme" do tema original
 name = { en = "Color scheme", pt_BR = "Esquema de cores" }
 default = "animatedbgm"
+order = ["animatedbgm", "animated", "dark", "light"]
 choices.animatedbgm = { name = { en = "Animated with BGM" } }
 
-choices.animated = { name = { en = "Animated" } }
+choices.animated = { name = { en = "Animated" }, vars = { music = "" } }
 
-choices.dark = { name = { en = "Dark", pt_BR = "Escuro" }, vars = { backgroundimage_opacity = 0.0, gridimageselectedcolor = "#434242FF", background_opacity = 1.0 } }
+choices.dark = { name = { en = "Dark", pt_BR = "Escuro" }, vars = { backgroundimage_opacity = 0.0, gridimageselectedcolor = "#434242FF", background_opacity = 1.0, music = "" } }
 
-choices.light = { name = { en = "Light", pt_BR = "Claro" }, vars = { backgroundimage_opacity = 0.0, controllercolor = "#434242FF", gridimageselectedcolor = "#F3EFE0FF", background_opacity = 1.0, background_src = "files/background.svg", controller_src = "files/system-controllers-light/${system}.svg" } }
+choices.light = { name = { en = "Light", pt_BR = "Claro" }, vars = { backgroundimage_opacity = 0.0, controllercolor = "#434242FF", gridimageselectedcolor = "#F3EFE0FF", background_opacity = 1.0, background_src = "files/background.svg", controller_src = "files/system-controllers-light/${system}.svg", music = "" } }
 
 [options.fontsize]
 # o subset "fontSize" do tema original
 name = { en = "Font size", pt_BR = "Tamanho da fonte" }
 default = "medium"
+order = ["medium", "small", "large"]
 choices.medium = { name = { en = "Medium", pt_BR = "Médio" } }
 
-choices.small = { name = { en = "Small", pt_BR = "Pequeno" }, vars = { gamelist-grid_columns = 7, gamelist-grid_rect_h = 0.775, gamelist-grid_rect_w = 0.85, gamelist-grid_rect_x = 0.485, gamelist-grid_rect_y = 0.52617, gamelist-grid_spacing = 0.05, list_row = 0.0525, list_size = 0.02, help_rect_h_2 = 0.045, prompt_rect_h = 0.06, prompt_size = 0.04 } }
+choices.small = { name = { en = "Small", pt_BR = "Pequeno" }, vars = { gamelist-grid_columns = 7, gamelist-grid_rect_w = 0.85, gamelist-grid_rect_x = 0.50125, gamelist-grid_rows = 3, gamelist-grid_spacing = 0.05, list_row = 0.03, list_size = 0.02, help_rect_h_2 = 0.028, help_size_2 = 0.02 } }
 
-choices.large = { name = { en = "Large", pt_BR = "Grande" }, vars = { gamelist-grid_rect_h = 0.605, gamelist-grid_rect_y = 0.43862, gamelist-grid_rows = 2, list_row = 0.13125, list_size = 0.05, help_rect_h_2 = 0.058, help_rect_y = 0.942, prompt_rect_h = 0.09375, prompt_size = 0.0625 } }
+choices.large = { name = { en = "Large", pt_BR = "Grande" }, vars = { gamelist-grid_item_h = 0.285, gamelist-grid_rect_h = 0.74825, gamelist-grid_rect_y = 0.56114, gamelist-grid_rows = 2.46, list_row = 0.075, list_size = 0.05, help_rect_h_2 = 0.0406, help_size_2 = 0.029, prompt_rect_h = 0.09375, prompt_size = 0.0625 } }
 

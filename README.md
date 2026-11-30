@@ -17,7 +17,7 @@ What changed for 4:3 handhelds:
 - pictures were made no larger than a 1024×768 screen shows them;
 - badges and the original's font sizes are not converted.
 
-Install it from Settings › Appearance › Theme store (launcher 0.6.1 or newer,
+Install it from Settings › Appearance › Theme store (launcher 0.7.1 or newer,
 which installs theme clips). Non-commercial use only (CC BY-NC-SA 4.0).
 
 Systems, collections and apps Arch R has and the original does not got

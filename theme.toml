@@ -1,10 +1,15 @@
-# Adroit, by RickAndTired (original) (CC BY-NC-SA 4.0), for ES-DE; converted for the Arch R launcher.
+# Convertido do tema do EmulationStation "adroit-es-de" pelo archr-es2theme.
+# Veja CONVERSAO.md: o que virou o quê e o que ficou de fora.
 include = ["parts/vars.toml", "parts/options.toml", "parts/view-grid-gamelist.toml", "parts/view-gridlogos-gamelist.toml", "parts/view-gridphysical-gamelist.toml", "parts/view-list-gamelist.toml", "parts/view-listnoart-gamelist.toml"]
 name = "Adroit"
 default_view = "grid-gamelist"
+font_hinting = "light"
 description = { en = "Adroit by RickAndTired, from ES-DE: a clean grid of system logos and covers over an animated neon background.", pt_BR = "Adroit de RickAndTired, vindo do ES-DE: grade limpa de logos e capas sobre um fundo neon animado." }
 author = "RickAndTired (original); Arch R (conversion)"
-version = "1.0.1"
-min_launcher = "0.6.1"
+version = "1.1.0"
+min_launcher = "0.7.1"
 license = "CC BY-NC-SA 4.0"
 background = "#000000"
+collections = "last"
+music = "$music"
+sounds = { back = "_esde/sounds/back.ogg", boot = "", browse = "_esde/sounds/systembrowse.ogg", error = "", favorite = "_esde/sounds/favorite.ogg", launch = "_esde/sounds/launch.ogg", menu_close = "", menu_open = "", move = "_esde/sounds/scroll.ogg", notice = "", page = "_esde/sounds/quicksysselect.ogg", select = "_esde/sounds/select.ogg", toggle = "" }

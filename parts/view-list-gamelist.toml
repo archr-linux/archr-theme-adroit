@@ -22,9 +22,25 @@ z = 16
 
 [[view.list-gamelist.systems.el]]
 id = "sysclock"
-kind = "status"
-rect = { h = 0.039, w = 0.2, x = 0.782, y = 0.02 }
+kind = "text"
+text = "${clock}"
+rect = { h = 0.045, w = 0.982, x = 0.982, y = 0.02 }
+anchor = "top-right"
+align = "right"
 color = "#F3EFE0FF"
+font = "_esde/Akrobat-Regular.ttf"
+long_text = "ellipsis"
+size = 0.03
+valign = "top"
+z = 320
+
+[[view.list-gamelist.systems.el]]
+id = "sysstatus"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = 0.682, y = 0.06 }
+align = "right"
+color = "#F3EFE0FF"
+icons = "_esde/status"
 z = 996
 
 [[view.list-gamelist.systems.el]]
@@ -32,11 +48,19 @@ id = "list"
 kind = "list"
 rect = { h = 0.75, w = "$list_rect_w", x = "$list_rect_x", y = 0.15 }
 color = "$controllercolor"
+counts = false
+cut = true
+exact = true
+favorite = "before"
 font = "files/akashi.ttf"
+gap = 0.0
+icons = false
+marquee = true
+padding = 0.0
 radius = 0.0
 row = "$list_row"
 scroll = "center"
-selected = { color = "$gridimageselectedcolor", fill = "$controllercolor" }
+selected = { color = "$gridimageselectedcolor", fill = "$controllercolor", width = "text" }
 size = "$list_size"
 whole_rows = true
 z = 200
@@ -62,30 +86,42 @@ z = 120
 [[view.list-gamelist.systems.el]]
 id = "help"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y" }
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = 0.95 }
 align = "center"
 badge = "#F3EFE0FF"
 color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+icons = "_esde/help"
+size = "$help_size_2"
+upper = true
 when = { aspect = ["classic"] }
 z = 995
 
 [[view.list-gamelist.systems.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = 0.07, w = 1.0, x = 0.0, y = 0.93 }
+rect = { h = 0.049, w = 1.0, x = 0.0, y = 0.95 }
 align = "center"
 badge = "#F3EFE0FF"
 color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+icons = "_esde/help"
+size = 0.035
+upper = true
 when = { aspect = ["square"] }
 z = 995
 
 [[view.list-gamelist.systems.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y" }
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = 0.95 }
 align = "center"
 badge = "#F3EFE0FF"
 color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+icons = "_esde/help"
+size = "$help_size_2"
+upper = true
 when = { aspect = ["wide"] }
 z = 995
 
@@ -93,10 +129,11 @@ z = 995
 id = "prompt"
 kind = "text"
 text = "Systems"
-rect = { h = "$prompt_rect_h", w = "$prompt_rect_w", x = "$prompt_rect_x", y = "$prompt_rect_y" }
+rect = { h = "$prompt_rect_h", w = "$prompt_rect_w_2", x = "$prompt_rect_x_2", y = "$prompt_rect_y_2" }
 color = "#F3EFE0FF"
 fit_text = "shrink"
 font = "files/akashi.ttf"
+long_text = "ellipsis"
 size = "$prompt_size"
 z = 160
 
@@ -129,9 +166,25 @@ z = 16
 
 [[view.list-gamelist.games.el]]
 id = "sysclock"
-kind = "status"
-rect = { h = 0.039, w = 0.2, x = 0.782, y = 0.02 }
+kind = "text"
+text = "${clock}"
+rect = { h = 0.045, w = 0.982, x = 0.982, y = 0.02 }
+anchor = "top-right"
+align = "right"
 color = "#F3EFE0FF"
+font = "_esde/Akrobat-Regular.ttf"
+long_text = "ellipsis"
+size = 0.03
+valign = "top"
+z = 320
+
+[[view.list-gamelist.games.el]]
+id = "sysstatus"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = 0.682, y = 0.06 }
+align = "right"
+color = "#F3EFE0FF"
+icons = "_esde/status"
 z = 996
 
 [[view.list-gamelist.games.el]]
@@ -139,11 +192,19 @@ id = "list"
 kind = "list"
 rect = { h = 0.75, w = "$list_rect_w", x = "$list_rect_x", y = 0.15 }
 color = "$controllercolor"
+counts = false
+cut = true
+exact = true
+favorite = "before"
 font = "files/akashi.ttf"
+gap = 0.0
+icons = false
+marquee = true
+padding = 0.0
 radius = 0.0
 row = "$list_row"
 scroll = "center"
-selected = { color = "$gridimageselectedcolor", fill = "$controllercolor" }
+selected = { color = "$gridimageselectedcolor", fill = "$controllercolor", width = "text" }
 size = "$list_size"
 whole_rows = true
 z = 200
@@ -160,32 +221,57 @@ z = 120
 [[view.list-gamelist.games.el]]
 id = "help"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y" }
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = 0.95 }
 align = "center"
 badge = "#F3EFE0FF"
 color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+icons = "_esde/help"
+size = "$help_size_2"
+upper = true
 when = { aspect = ["classic"] }
 z = 995
 
 [[view.list-gamelist.games.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = 0.045, w = 1.0, x = 0.0, y = 0.95 }
+rect = { h = 0.0301, w = 1.0, x = 0.0, y = 0.95 }
 align = "center"
 badge = "#F3EFE0FF"
 color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+icons = "_esde/help"
+size = 0.0215
+upper = true
 when = { aspect = ["square"] }
 z = 995
 
 [[view.list-gamelist.games.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y" }
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = 0.95 }
 align = "center"
 badge = "#F3EFE0FF"
 color = "#F3EFE0FF"
+font = "files/akashi.ttf"
+icons = "_esde/help"
+size = "$help_size_2"
+upper = true
 when = { aspect = ["wide"] }
 z = 995
+
+[[view.list-gamelist.games.el]]
+id = "system-name"
+kind = "text"
+text = "${system.name}"
+rect = { h = "$prompt_rect_h", w = "$prompt_rect_w_2", x = "$prompt_rect_x_2", y = "$prompt_rect_y_2" }
+color = "#F3EFE0FF"
+fit_text = "shrink"
+font = "files/akashi.ttf"
+long_text = "ellipsis"
+size = "$prompt_size"
+upper = true
+z = 160
 
 [[view.list-gamelist.games.el]]
 id = "rating-outline"
@@ -196,6 +282,20 @@ anchor = "right"
 fit = "stretch"
 tint = "$controllercolor"
 z = 120
+
+[[view.list-gamelist.games.el]]
+id = "rating"
+kind = "text"
+text = "${game.rating.short}"
+rect = { h = 0.05, w = 0.05, x = "$rating_rect_x", y = 0.7175 }
+anchor = "center"
+color = "$controllercolor"
+font = "files/akashi.ttf"
+long_text = "clip"
+size = 0.02
+valign = "middle"
+wrap = true
+z = 160
 
 [[view.list-gamelist.games.el]]
 id = "players-outline"
@@ -211,19 +311,35 @@ z = 120
 id = "players"
 kind = "text"
 text = "${game.players.count}"
-rect = { h = 0.05, w = 0.05, x = "$players_rect_x_2", y = 0.66375 }
+rect = { h = 0.05, w = 0.05, x = "$rating_rect_x", y = 0.66375 }
 anchor = "center"
 color = "$controllercolor"
 font = "files/akashi.ttf"
+long_text = "clip"
 size = 0.02
+valign = "middle"
 wrap = true
+z = 160
+
+[[view.list-gamelist.games.el]]
+id = "playtime"
+kind = "text"
+text = "${game.playtime.time}"
+rect = { h = 0.024, w = 0.3, x = "$playtime_rect_x_2", y = "$playtime_rect_y_2" }
+align = "center"
+color = "$controllercolor"
+fit_text = "shrink"
+font = "files/akashi.ttf"
+long_text = "clip"
+shrink_min = 0.8
+size = 0.02
 z = 160
 
 [[view.list-gamelist.games.el]]
 id = "video"
 kind = "video"
 src = "game.video"
-fallback = ["game.screenshot", "game.cover"]
+fallback = ["game.cover", "game.screenshot", "$controller_src"]
 rect = { h = 0.4, w = "$controller_rect_w", x = "$controller_rect_x", y = 0.75 }
 anchor = "bottom"
 delay = 1.9
@@ -239,46 +355,18 @@ fit = "stretch"
 opacity = "$background_opacity"
 z = 4
 
-# Detalhes: a tela de jogos com a capa, a ficha e os botões no lugar da lista.
+# Detalhes: a tela de jogos do tema, com os botões no pé da lista, nas cores dela.
 [view.list-gamelist.details]
 base = "games"
-remove = ["list"]
-
-[[view.list-gamelist.details.el]]
-id = "fundo-ficha"
-kind = "rect"
-rect = { h = 0.78, w = 0.53, x = 0.04, y = 0.135 }
-fill = "#00000099"
-radius = 0.012
-z = 899
-
-[[view.list-gamelist.details.el]]
-id = "capa"
-kind = "image"
-src = ["game.cover", "game.screenshot"]
-rect = { h = 0.375, w = 0.5, x = 0.055, y = 0.15 }
-radius = 0.01
-z = 900
-
-[[view.list-gamelist.details.el]]
-id = "ficha"
-kind = "fields"
-rows = [
-  { label = "@genre", value = "${game.genre}" },
-  { label = "@players", value = "${game.players}" },
-  { label = "@developer", value = "${game.developer}" },
-  { label = "@last_played", value = "${game.last_played}" },
-]
-rect = { h = 0.24, w = 0.5, x = 0.055, y = 0.5475 }
-size = 0.02125
-upper_labels = true
-z = 900
-font = "files/akashi.ttf"
-color = "#F3EFE0FF"
-label_color = "#F3EFE0FF"
+remove = ["help"]
 
 [[view.list-gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.075, w = 0.5, x = 0.055, y = 0.81 }
+rect = { h = 0.045, w = 0.42, x = 0.02, y = 0.94 }
 z = 900
+fill = "#00000000"
+font = "files/akashi.ttf"
+color = "$controllercolor"
+selected_fill = "$controllercolor"
+selected_color = "$gridimageselectedcolor"
